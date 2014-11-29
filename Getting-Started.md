@@ -22,7 +22,7 @@ This is an example of the open street map tile source:
 
 # 3) Calculate which tiles you need
 
-    var extent = new Extent(-20037508.342, -20037508.342, 20037508.342, 20037508.342);
+    var extent = new Extent(-20037508, -20037508, 20037508, 20037508);
     var screenWidthInPixels = 400; // The width of your visual map on screen in pixels
     var resolution = extent.Width / screenWidthInPixels;
     var tileInfos = tileSource.GetTilesInView(extent, resolution);

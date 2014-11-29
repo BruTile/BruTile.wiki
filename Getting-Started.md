@@ -3,6 +3,7 @@ BruTile is a library that helps you to access map tile services like OSM and man
 BruTile does not display those tiles. You need to:Use a mapping library like SharpMap, ArcBruTile or Mapsui or write your own code to display tiles. 
 
 What BruTile does is:
+
 1 Helps you to construct a tile source, an object that has all information about a tile service.
 2 Given a certain map extent and a map resolution (units per pixel) it calculates which tiles you need.
 3 Helps you fetch those tiles 

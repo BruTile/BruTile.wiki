@@ -15,8 +15,8 @@ PM> install-package BruTile
 ```
 
 ### 1) Create a tile source
-This is an example of the open street map tile source:
 
+    // This is an example that creates the open street map tile source:
     var tileSource = new HttpTileSource(new GlobalSphericalMercator(0, 18),
         "http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         new[] {"a", "b", "c"}, "OSM");

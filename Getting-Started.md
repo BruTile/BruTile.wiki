@@ -1,4 +1,4 @@
-BruTile is a library that helps you to access tile services for mapping like open street map and many others. 
+BruTile is a library that helps you to access tile services for mapping like openstreetmap and many others. 
 
 BruTile does not display those tiles. You need to use a mapping library like SharpMap, ArcBruTile or Mapsui or write your own code to display tiles. 
 

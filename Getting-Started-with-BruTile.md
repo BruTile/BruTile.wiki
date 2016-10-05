@@ -1,4 +1,4 @@
-BruTile is a library that helps you to access tile services for mapping like openstreetmap and many others. 
+BruTile is a library that helps you to access tile services for mapping like OpenStreetMap and many others. 
 
 BruTile does not display those tiles. You need to use a mapping library like SharpMap, ArcBruTile or Mapsui or write your own code to display tiles. 
 
@@ -16,7 +16,7 @@ PM> install-package BruTile
 
 ### 1) Create a tile source
 
-    // This is an example that creates the open street map tile source:
+    // This is an example that creates the OpenStreetMap tile source:
     var tileSource = new HttpTileSource(new GlobalSphericalMercator(0, 18),
         "http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         new[] {"a", "b", "c"}, "OSM");

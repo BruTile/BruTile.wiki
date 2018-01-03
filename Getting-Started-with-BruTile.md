@@ -37,5 +37,16 @@ PM> install-package BruTile
         tiles[tileInfo] = tileSource.Provider.GetTile(tileInfo);
     }
    
+### 4) Try other tile sources
+
+You can easily create an `ITileSource` for a number of predefined tile servers with single line statements like:
+
+    var tileSource1 = KnownTileSources.Create(KnownTileSource.OpenStreetMap)
+    var tileSource2 = KnownTileSources.Create(KnownTileSource.MapQuestAerial)
+    var tileSource3 = KnownTileSources.Create(KnownTileSource.BingHybrid)
+    var tileSource4 = KnownTileSources.Create(KnownTileSource.StamenTonerLite)
+    var tileSource5 = KnownTileSources.Create(KnownTileSource.EsriWorldShadedRelief)
+
+The predefined tile sources are defined in a single file. Take a look at that file [here](https://github.com/BruTile/BruTile/blob/master/BruTile/Predefined/KnownTileSources.cs) to learn how you could create any tile source.
 
 

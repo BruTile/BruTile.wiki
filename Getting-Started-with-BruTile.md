@@ -8,12 +8,8 @@ What BruTile does is:
 2. Given a certain map extent and a map resolution (units per pixel) it calculates which tiles you need.
 3. Helps you fetch those tiles.
 
-### Create your app
-
-Create a .NET Console app
-
-### Add the BruTile NuGet package
-In your project add BruTile from the NuGet. Use the package manager tools in Visual Studio or add it from the package manager console:
+### Create an app and add the BruTile NuGet package
+Create a .NET Console app in Visual Studio. The the BruTile NuGet package. Use the package manager tools in Visual Studio or add it from the package manager console:
 ```
 PM> install-package BruTile 
 ```
@@ -67,5 +63,7 @@ var tileSource4 = KnownTileSources.Create(KnownTileSource.StamenTonerLite);
 var tileSource5 = KnownTileSources.Create(KnownTileSource.EsriWorldShadedRelief);
 ```
 The predefined tile sources are defined in a single file. Take a look at that file [here](https://github.com/BruTile/BruTile/blob/master/BruTile/Predefined/KnownTileSources.cs) to learn how you could create any tile source.
+
+The above can also be found in the BruTile sample called BruTile.GettingStarted.
 
 

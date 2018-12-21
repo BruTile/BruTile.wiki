@@ -56,7 +56,7 @@ This will be the output:
 ```c#
 // You can easily create an ITileSource for a number of predefined tile servers
 // with single line statements like:
-var tileSource1 = KnownTileSources.Create(KnownTileSource.OpenStreetMap);
+var tileSource1 = KnownTileSources.Create(); // The default is OpenStreetMap
 var tileSource2 = KnownTileSources.Create(KnownTileSource.BingAerial);
 var tileSource3 = KnownTileSources.Create(KnownTileSource.BingHybrid);
 var tileSource4 = KnownTileSources.Create(KnownTileSource.StamenTonerLite);

@@ -43,11 +43,11 @@ foreach (var tileInfo in tileInfos)
 You can easily create an `ITileSource` for a number of predefined tile servers with single line statements like:
 
 ```c#
-            var tileSource1 = KnownTileSources.Create(KnownTileSource.OpenStreetMap);
-            var tileSource2 = KnownTileSources.Create(KnownTileSource.BingAerial);
-            var tileSource3 = KnownTileSources.Create(KnownTileSource.BingHybrid);
-            var tileSource4 = KnownTileSources.Create(KnownTileSource.StamenTonerLite);
-            var tileSource5 = KnownTileSources.Create(KnownTileSource.EsriWorldShadedRelief);
+var tileSource1 = KnownTileSources.Create(KnownTileSource.OpenStreetMap);
+var tileSource2 = KnownTileSources.Create(KnownTileSource.BingAerial);
+var tileSource3 = KnownTileSources.Create(KnownTileSource.BingHybrid);
+var tileSource4 = KnownTileSources.Create(KnownTileSource.StamenTonerLite);
+var tileSource5 = KnownTileSources.Create(KnownTileSource.EsriWorldShadedRelief);
 ```
 The predefined tile sources are defined in a single file. Take a look at that file [here](https://github.com/BruTile/BruTile/blob/master/BruTile/Predefined/KnownTileSources.cs) to learn how you could create any tile source.
 

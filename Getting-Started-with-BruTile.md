@@ -32,17 +32,30 @@ var tileInfos = tileSource.Schema.GetTileInfos(extent, resolution);
 
 ### 3) Fetch the tiles from the service
 ```c#
-var tiles = new Dictionary<TileInfo, byte[]>();
 foreach (var tileInfo in tileInfos)
 {
-    tiles[tileInfo] = tileSource.GetTile(tileInfo);
+    var tile = tileSource.GetTile(tileInfo);
+
+    Console.WriteLine(
+        $"tile col: {tileInfo.Index.Col}, " +
+        $"tile row: {tileInfo.Index.Row}, " +
+        $"tile level: {tileInfo.Index.Level} , " +
+        $"tile size {tile.Length}");
 }
 ```
+This will be the output:
+
+    tile col: 0, tile row: 0, tile level: 1 , tile size 11276
+    tile col: 0, tile row: 1, tile level: 1 , tile size 3260
+    tile col: 1, tile row: 0, tile level: 1 , tile size 10679
+    tile col: 1, tile row: 1, tile level: 1 , tile size 4009
+
 ### 4) Try other tile sources
 
-You can easily create an `ITileSource` for a number of predefined tile servers with single line statements like:
 
 ```c#
+// You can easily create an ITileSource for a number of predefined tile servers
+// with single line statements like:
 var tileSource1 = KnownTileSources.Create(KnownTileSource.OpenStreetMap);
 var tileSource2 = KnownTileSources.Create(KnownTileSource.BingAerial);
 var tileSource3 = KnownTileSources.Create(KnownTileSource.BingHybrid);

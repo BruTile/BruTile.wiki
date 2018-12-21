@@ -1,6 +1,6 @@
 BruTile is a library that helps you to access tile services for mapping like OpenStreetMap and many others. 
 
-BruTile does not display those tiles. You need to use a mapping library like SharpMap, ArcBruTile or Mapsui or write your own code to display tiles. 
+BruTile does not display those tiles. You need to use a mapping library like SharpMap, ArcBruTile or [Mapsui](https://github.com/Mapsui/Mapsui) or write your own code to display tiles. 
 
 What BruTile does is:
 
@@ -8,8 +8,12 @@ What BruTile does is:
 2. Given a certain map extent and a map resolution (units per pixel) it calculates which tiles you need.
 3. Helps you fetch those tiles.
 
-### First you need to add the BruTile NuGet package
-In your project add BruTile from the NuGet. Use the package manager tools in Visual Studio or Xamarin Studio or add it from the package manager console:
+### Create your app
+
+Create a .NET Console app
+
+### Add the BruTile NuGet package
+In your project add BruTile from the NuGet. Use the package manager tools in Visual Studio or add it from the package manager console:
 ```
 PM> install-package BruTile 
 ```

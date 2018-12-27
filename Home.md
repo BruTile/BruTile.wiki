@@ -1,3 +1,1 @@
-Hi! Welcome to the BruTile wiki.
-
-Please take a look at our [getting started page](https://github.com/BruTile/BruTile/wiki/Getting-Started-with-BruTile).
+Everything is now in the [README.md](https://github.com/BruTile/BruTile/blob/master/README.md)
